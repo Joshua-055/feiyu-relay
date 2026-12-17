@@ -1,0 +1,7 @@
+{
+  "name": "feiyu-relay",
+  "private": true,
+  "description": "飞羽对决的联机中转",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
